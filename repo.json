@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-movie-900-999/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-movie-900-999/",
-  "status": "planned"
+  "status": "ready"
 }
