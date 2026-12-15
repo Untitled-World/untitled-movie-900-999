@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 5239296,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "ab_gacha_911_mv2-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "ab_gacha_911_mv2-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "ab_gacha_911_mv2-003.usm.bytes"
+    }
+  ]
+}
